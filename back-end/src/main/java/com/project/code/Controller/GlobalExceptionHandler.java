@@ -1,6 +1,12 @@
 package com.project.code.Controller;
 
+import java.util.HashMap;
+import java.util.Map;
 
+import org.springframework.http.converter.HttpMessageNotReadableException;
+import org.springframework.web.bind.annotation.RestControllerAdvice;
+
+@RestControllerAdvice
 public class GlobalExceptionHandler {
 
 // 1. Set Up the Global Exception Handler Class:
@@ -14,5 +20,11 @@ public class GlobalExceptionHandler {
 //    - Use `@ResponseStatus(HttpStatus.BAD_REQUEST)` to specify that the response status will be **400 Bad Request** when this exception is thrown.
 //    - The method should return a `Map<String, Object>` with the following key:
 //        - **`message`**: The error message should indicate that the input provided is invalid. The value should be `"Invalid input: The data provided is not valid."`.
+	
+	public Map<String, Object> handleJsonParseException(HttpMessageNotReadableException ex) {
+		Map<String, Object> response = new HashMap<>();
+		response.put("message", "Invalid input: The data provided is not valid.");
+		return response;
+	}
     
 }
