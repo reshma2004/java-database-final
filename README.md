@@ -1,6 +1,4 @@
-The Retail Inventory Backend Final Project development.
-This project is an opportunity to demonstrate your understanding of building a structured backend for a retail management system using Java, Spring Boot, and MySQL.
-Design a proper domain model for retail inventory
-Implement Spring Boot models, repositories, services, and controllers
-Integrate and validate data using JPA and Hibernate
-Ensure the backend compiles without errors
+Retail Management System is backend application designed for creating and maintaining store records, managing the product catalogs and monitoring and updating inventory across all stores. 
+Developed models, controllers, services, and repositories for Store, Product, Inventory, Order, Customers, and Reviews
+Build RESTful endpoints in Spring Boot to interact with the front end
+Used Hibernate for database interactions and validations.
